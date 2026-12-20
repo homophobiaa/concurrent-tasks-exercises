@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
     <StartupObject Condition="'$(StartupObject)' == ''">Exercise01.Program</StartupObject>
   </PropertyGroup>
+  <ItemGroup>
+    <!-- Changing the entry point must invalidate incremental compilation. -->
+    <CompilerVisibleProperty Include="StartupObject" />
+  </ItemGroup>
 </Project>
